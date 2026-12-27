@@ -574,3 +574,27 @@ button:active,
 .header-button:active {
     transform: scale(0.97);
 }
+/* ОБНОВЛЁННЫЙ FOOTER */
+
+.footer {
+    background: #19372c;
+    color: #f5f2e9;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+.footer p {
+    opacity: 0.8;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.footer a {
+    color: #d7b58d;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: white;
+}
