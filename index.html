@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Кафе Уют. Вкусная еда, ароматный кофе и приятная атмосфера.">
+    <title>Кафе Уют | Вкусные моменты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header"><a href="#gallery">Галерея</a>
+        <a href="#" class="logo">УЮТ<span>.</span></a>
+
+        <nav class="navigation">
+    <a href="#home">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#menu">Меню</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contacts">Контакты</a>
+</nav>
+        
+        <a href="#booking" class="header-button">Забронировать</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">ДОБРО ПОЖАЛОВАТЬ В КАФЕ «УЮТ»</p>
+
+                <h1>Место, где<br>вкусно <span>каждый день</span></h1>
+
+                <p class="hero-description">
+                    Свежие продукты, ароматный кофе и атмосфера,
+                    в которую хочется возвращаться.
+                </p>
+
+                <a href="#menu" class="main-button">Посмотреть меню</a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <p class="section-label">НАША ФИЛОСОФИЯ</p>
+            <h2>Больше, чем просто кафе</h2>
+            <p>
+                Мы создали место, где можно отдохнуть от суеты,
+                встретиться с друзьями и насладиться любимыми блюдами.
+                Каждое утро мы готовим для вас с заботой.
+            </p>
+        </section>
+
+        <section class="menu" id="menu">
+            <p class="section-label">ПОПРОБУЙТЕ НАШЕ</p>
+            <h2>Популярное меню</h2>
+
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <div class="menu-image coffee"></div>
+                    <div class="menu-info">
+                        <h3>Капучино</h3>
+                        <p>Нежный кофе с молочной пенкой</p>
+                        <strong>220 ₽</strong>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-image pancakes"></div>
+                    <div class="menu-info">
+                        <h3>Панкейки</h3>
+                        <p>Пышные панкейки с ягодами</p>
+                        <strong>350 ₽</strong>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="menu-image dessert"></div>
+                    <div class="menu-info">
+                        <h3>Чизкейк</h3>
+                        <p>Нежный десерт с ягодным соусом</p>
+                        <strong>290 ₽</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+<section class="gallery" id="gallery">
+    <p class="section-label">АТМОСФЕРА НАШЕГО КАФЕ</p>
+    <h2>Здесь приятно проводить время</h2>
+
+    <p class="gallery-description">
+        Уютная атмосфера, вкусная еда и моменты,
+        которыми хочется делиться.
+    </p>
+
+    <div class="gallery-grid">
+        <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900"
+            alt="Интерьер уютного кафе"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900"
+            alt="Столики в кафе"
+        >
+
+        <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900"
+            alt="Кофе в кафе"
+        >
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <p class="section-label">ВАШ ВЕЧЕР НАЧИНАЕТСЯ ЗДЕСЬ</p>
+    <h2>Забронировать столик</h2>
+    <p class="booking-description">
+        Заполните форму, и мы поможем организовать ваш визит.
+    </p>
+
+    <form id="booking-form">
+        <input type="text" id="guest-name" placeholder="Ваше имя" required>
+
+        <input type="tel" id="guest-phone" placeholder="Ваш телефон" required>
+
+        <input type="date" id="booking-date" required>
+
+        <input type="time" id="booking-time" required>
+
+        <select id="guest-count" required>
+            <option value="">Количество гостей</option>
+            <option value="1">1 гость</option>
+            <option value="2">2 гостя</option>
+            <option value="3">3 гостя</option>
+            <option value="4">4 гостя</option>
+            <option value="5">5 гостей</option>
+            <option value="6">6 гостей</option>
+        </select>
+
+        <button type="submit" class="main-button">
+            Отправить заявку
+        </button>
+    </form>
+</section>
+
+        <section class="contacts" id="contacts">
+    <p class="section-label">БУДЕМ РАДЫ ВАС ВИДЕТЬ</p>
+    <h2>Ждём вас в гости</h2>
+    <p>Адрес: будет добавлен после согласования</p>
+    <p>Телефон: будет добавлен после согласования</p>
+    <p>Часы работы: уточняются</p>
+    <a href="#booking" class="main-button">Забронировать столик</a>
+</section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Кафе «Уют». Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
